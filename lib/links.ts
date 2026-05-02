@@ -10,6 +10,7 @@ import {
   Facebook,
   Linkedin,
   MessageCircle,
+  Code2,
 } from "lucide-react";
 import type { LinkItem } from "@/components/LinkCard";
 
@@ -61,31 +62,14 @@ export const linkGroups: LinkGroup[] = [
     ],
   },
   {
-    label: "Folge mir",
-    links: [
-      {
-        title: "Instagram",
-        description: "Reels, Webdesign-Content und Einblicke",
-        href: "https://www.instagram.com/nuvio_labs/",
-        icon: Instagram,
-      },
-      {
-        title: "Facebook",
-        description: "NuVioLabs auf Facebook",
-        href: "https://www.facebook.com/profile.php?id=61586914871630",
-        icon: Facebook,
-      },
-      {
-        title: "LinkedIn",
-        description: "Axel Schurer – NuVioLabs",
-        href: "https://www.linkedin.com/in/axel-schurer-99b22a3b9",
-        icon: Linkedin,
-      },
-    ],
-  },
-  {
     label: "Empfehlungen",
     links: [
+      {
+        title: "VS Code",
+        description: "Mein Code-Editor — kostenlos und extrem leistungsstark",
+        href: "https://code.visualstudio.com",
+        icon: Code2,
+      },
       {
         title: "Social Media planen",
         description: "Beiträge planen und analysieren wie ein Profi",
@@ -106,6 +90,29 @@ export const linkGroups: LinkGroup[] = [
         href: "https://aklam.io/mL9GvN5m",
         icon: Server,
         affiliate: true,
+      },
+    ],
+  },
+  {
+    label: "Folge mir",
+    links: [
+      {
+        title: "Instagram",
+        description: "Reels, Webdesign-Content und Einblicke",
+        href: "https://www.instagram.com/nuvio_labs/",
+        icon: Instagram,
+      },
+      {
+        title: "Facebook",
+        description: "NuVioLabs auf Facebook",
+        href: "https://www.facebook.com/profile.php?id=61586914871630",
+        icon: Facebook,
+      },
+      {
+        title: "LinkedIn",
+        description: "Axel Schurer – NuVioLabs",
+        href: "https://www.linkedin.com/in/axel-schurer-99b22a3b9",
+        icon: Linkedin,
       },
     ],
   },
