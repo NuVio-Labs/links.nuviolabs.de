@@ -89,6 +89,7 @@ export const linkGroups: LinkGroup[] = [
         description: "Mein empfohlener Hosting-Anbieter für kleine Websites",
         href: "https://aklam.io/mL9GvN5m",
         icon: Server,
+        affiliate: true,
       },
     ],
   },

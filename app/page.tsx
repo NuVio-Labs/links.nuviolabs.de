@@ -96,6 +96,13 @@ export default function LinksPage() {
             <p style={{ fontSize: 11, color: "var(--nv-text-muted)", margin: 0 }}>
               © {new Date().getFullYear()} NuVioLabs · Axel Schurer
             </p>
+            <p style={{
+              fontSize: 10, color: "var(--nv-text-muted)", margin: "6px 0 0",
+              textAlign: "center", lineHeight: 1.6, opacity: 0.7, maxWidth: 320,
+            }}>
+              * Mit „Affiliate" markierte Links sind Empfehlungslinks. Wenn du darüber kaufst,
+              erhalte ich ggf. eine Provision — für dich entstehen keine Mehrkosten.
+            </p>
           </motion.footer>
 
         </div>
