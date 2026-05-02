@@ -5,6 +5,7 @@ import {
   Instagram,
   Server,
   Dumbbell,
+  Mic2,
   Facebook,
   Linkedin,
   MessageCircle,
@@ -84,6 +85,13 @@ export const linkGroups: LinkGroup[] = [
   {
     label: "Empfehlungen",
     links: [
+      {
+        title: "ElevenLabs – KI Stimmen",
+        description: "KI Stimmen für Reels, Voiceover und Content",
+        href: "https://try.elevenlabs.io/nn7xv6zwf63y",
+        icon: Mic2,
+        affiliate: true,
+      },
       {
         title: "IONOS – Hosting & Domains",
         description: "Mein empfohlener Hosting-Anbieter für kleine Websites",
