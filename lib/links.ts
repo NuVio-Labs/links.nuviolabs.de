@@ -6,6 +6,7 @@ import {
   Server,
   Dumbbell,
   Mic2,
+  CalendarDays,
   Facebook,
   Linkedin,
   MessageCircle,
@@ -85,6 +86,13 @@ export const linkGroups: LinkGroup[] = [
   {
     label: "Empfehlungen",
     links: [
+      {
+        title: "Social Media planen",
+        description: "Beiträge planen und analysieren wie ein Profi",
+        href: "https://ff.mtr.cool/JFKFSP",
+        icon: CalendarDays,
+        affiliate: true,
+      },
       {
         title: "ElevenLabs – KI Stimmen",
         description: "KI Stimmen für Reels, Voiceover und Content",
