@@ -1,85 +1,94 @@
-export type LinkItem = {
-  label: string;
-  url: string;
-  description?: string;
-  badge?: string;
-  external?: boolean;
-};
+import {
+  Globe,
+  Mail,
+  Github,
+  Instagram,
+  Server,
+  Dumbbell,
+  Facebook,
+  Linkedin,
+  MessageCircle,
+} from "lucide-react";
+import type { LinkItem } from "@/components/LinkCard";
 
 export type LinkGroup = {
-  title?: string;
+  label: string;
   links: LinkItem[];
-};
-
-export const profile = {
-  name: "NuVioLabs",
-  tagline: "Dein direkter Ansprechpartner für Web & Digital.",
-  avatar: "/logo-icon.webp",
-  website: "https://www.nuviolabs.de",
 };
 
 export const linkGroups: LinkGroup[] = [
   {
-    title: "Über mich",
+    label: "Kontakt & Anfragen",
     links: [
       {
-        label: "Website",
-        url: "https://www.nuviolabs.de",
-        description: "nuviolabs.de",
-        external: true,
+        title: "Website ansehen",
+        description: "Portfolio, Leistungen und Kontakt",
+        href: "https://www.nuviolabs.de",
+        icon: Globe,
+        featured: true,
       },
       {
-        label: "Projekt anfragen",
-        url: "https://www.nuviolabs.de/#contact",
-        description: "Direkt Kontakt aufnehmen",
-        external: true,
+        title: "Projektanfrage stellen",
+        description: "Schreib mir für Websites, Landingpages oder digitale Ideen",
+        href: "mailto:contact@nuviolabs.de",
+        icon: Mail,
+      },
+      {
+        title: "WhatsApp Business",
+        description: "Direkt schreiben — schnellste Antwort",
+        href: "https://wa.me/4915901698608",
+        icon: MessageCircle,
       },
     ],
   },
   {
-    title: "Kontakt",
+    label: "Projekte",
     links: [
       {
-        label: "WhatsApp Business",
-        url: "https://wa.me/message/NUVIOLABS",
-        description: "Direkt schreiben",
-        badge: "Schnellste Antwort",
-        external: true,
+        title: "NuVio Core",
+        description: "Multi-Tenant SaaS-System in Entwicklung",
+        href: "https://github.com/NuVio-Labs/Core",
+        icon: Github,
+      },
+      {
+        title: "Physio Athlete by Lea",
+        description: "Abgeschlossenes Kundenprojekt — Website für Physio & Sport",
+        href: "https://nuvio-labs.github.io/Physio-Athlete_by_Lea/",
+        icon: Dumbbell,
       },
     ],
   },
   {
-    title: "Partner & Tools",
+    label: "Folge mir",
     links: [
       {
-        label: "IONOS – Hosting & Domains",
-        url: "https://aklam.io/mL9GvN5m",
-        description: "Mein empfohlener Hosting-Anbieter",
-        badge: "Empfehlung",
-        external: true,
-      },
-    ],
-  },
-  {
-    title: "Folge mir",
-    links: [
-      {
-        label: "Instagram",
-        url: "https://www.instagram.com/nuvio_labs/",
-        description: "@nuvio_labs",
-        external: true,
+        title: "Instagram",
+        description: "Reels, Webdesign-Content und Einblicke",
+        href: "https://www.instagram.com/nuvio_labs/",
+        icon: Instagram,
       },
       {
-        label: "Facebook",
-        url: "https://www.facebook.com/profile.php?id=61586914871630",
-        description: "NuVioLabs",
-        external: true,
+        title: "Facebook",
+        description: "NuVioLabs auf Facebook",
+        href: "https://www.facebook.com/profile.php?id=61586914871630",
+        icon: Facebook,
       },
       {
-        label: "LinkedIn",
-        url: "https://www.linkedin.com/in/axel-schurer-99b22a3b9",
+        title: "LinkedIn",
         description: "Axel Schurer – NuVioLabs",
-        external: true,
+        href: "https://www.linkedin.com/in/axel-schurer-99b22a3b9",
+        icon: Linkedin,
+      },
+    ],
+  },
+  {
+    label: "Empfehlungen",
+    links: [
+      {
+        title: "IONOS – Hosting & Domains",
+        description: "Mein empfohlener Hosting-Anbieter für kleine Websites",
+        href: "https://aklam.io/mL9GvN5m",
+        icon: Server,
       },
     ],
   },
